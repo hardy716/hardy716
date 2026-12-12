@@ -30,7 +30,7 @@ A codegen-free DSL for Flutter UI — responsive branching, design tokens, chain
 
 #### 3. 📅 [kanban-calendar](https://github.com/hardy716/kanban-calendar)
 
-A Kanban board and a calendar sharing **one** task instead of two copies of it. On the [App Store](https://apps.apple.com/app/id6837627286) (iOS · macOS) and [the web](https://hardy-kanban-board.web.app).
+A Kanban board and a calendar sharing **one** task instead of two copies of it. On the [App Store](https://apps.apple.com/app/id6837627286) (iOS · macOS), [Google Play](https://play.google.com/store/apps/details?id=com.hardy.kanbanboard), and [the web](https://hardy-kanban-board.web.app).
 
 #### 4. 🧠 [just-study](https://github.com/hardy716/just-study)
 
